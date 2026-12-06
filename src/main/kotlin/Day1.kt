@@ -1,20 +1,19 @@
 package com.jsousa.personal
 
-import java.io.File
-
 class Day1 : Day() {
 
     var idNumbers : MutableList<Long> = mutableListOf()
     var occurrenceMap : MutableMap<Long, Long> = mutableMapOf()
 
-    override fun init(inputFilePath: String) {
-        val inputFile = File(inputFilePath).readLines()
-        for (inputLine in inputFile) {
-            idNumbers.add(inputLine.trim().toLong())
-        }
-        println("init successfully")
+    override fun init(resourcesFile: String) {
+        val input = object {}.javaClass.getResourceAsStream(resourcesFile)?.bufferedReader()?.readLines()
+        if (input != null) {
+            for (inputLine in input) {
+                idNumbers.add(inputLine.trim().toLong())
+            }
 
-        createOccurrenceMap(idNumbers)
+            createOccurrenceMap(idNumbers)
+        }
     }
     override fun exercise1(): Long {
         println("exercise1")
