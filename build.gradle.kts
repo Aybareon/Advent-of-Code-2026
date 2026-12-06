@@ -40,7 +40,7 @@ tasks.register("newDay") {
                 """
                 class Day$day : Day() {
 
-                    override fun init(resourceFile: String) {
+                    override fun init(resourcesFile: String) {
                         TODO()
                     }
 
