@@ -1,5 +1,3 @@
-package com.jsousa.personal
-
 class Day1 : Day() {
 
     var idNumbers : MutableList<Long> = mutableListOf()

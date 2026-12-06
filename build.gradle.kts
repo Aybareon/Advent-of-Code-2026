@@ -2,7 +2,7 @@ plugins {
     kotlin("jvm") version "2.2.21"
 }
 
-group = "com.jsousa.personal"
+group = "com.jsousa.personal.adventofcode2026"
 version = "1.0-SNAPSHOT"
 
 repositories {
