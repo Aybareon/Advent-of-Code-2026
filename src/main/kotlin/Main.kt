@@ -7,4 +7,5 @@ fun main() {
     val day2 = Day2()
     day2.init("day2/input.txt")
     day2.exercise1()
+    day2.exercise2()
 }
